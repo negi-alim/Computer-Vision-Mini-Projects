@@ -2,8 +2,6 @@
 
 ## Problem Statement
 
-**Part A:**
-
 Generate image histograms for several similar images with different brightness levels, as well as images with different patterns and textures.
 
 By examining the generated histograms, discuss the advantages and disadvantages of using image histograms as image features.
