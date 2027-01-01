@@ -91,15 +91,6 @@ The projects cover the following topics:
 - Examines the differences between smoothing and detail enhancement.
 - Visualizes and compares the effects of both filtering approaches on different images.
 
-### Q7 — Image Convolution and Padding
-
-**Topics:** Convolution, Zero Padding, Border Reflection
-
-- Explores image convolution using a predefined filter kernel.
-- Examines zero-padding as a boundary-handling technique.
-- Implements convolution with zero-padding.
-- Studies border reflection as an alternative boundary-handling approach.
-- Compares the effects of different padding strategies on convolution results.
 
 ### Q8 — Sliding Window-Based Image Analysis
 
