@@ -1,6 +1,6 @@
 # Computer Vision Mini Projects
 
-A collection of 10 Python-based mini projects developed as part of a university course in **Computer Vision**.
+A collection of 9 Python-based mini projects developed as part of a university course in **Computer Vision**.
 
 This repository explores fundamental image processing and computer vision concepts through practical implementations, including image enhancement, histogram analysis, spatial filtering, convolution, and image sharpening.
 
