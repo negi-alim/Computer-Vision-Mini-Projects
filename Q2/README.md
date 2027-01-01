@@ -37,7 +37,7 @@ The same input image is used in both parts of the project to ensure a consistent
 
 ### Implementation
 
-**Source File:** `Gamma.py` *(suggested filename)*
+**Source File:** `Gamma.py` 
 
 The gamma transformation is implemented using Python, OpenCV, NumPy, and Matplotlib.
 
@@ -98,7 +98,7 @@ Therefore, gamma correction alone is not particularly effective for improving th
 
 ### Implementation
 
-**Source File:** `Contrast_Stretching.py` *(suggested filename)*
+**Source File:** `Contrast_Stretching.py` 
 
 Contrast stretching is implemented using NumPy for pixel intensity manipulation and Matplotlib for visualization.
 
